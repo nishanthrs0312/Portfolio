@@ -1668,11 +1668,6 @@ Upload to GitHub Pages for free hosting.
 <img width="1917" height="1097" alt="image" src="https://github.com/user-attachments/assets/5323a08a-07b7-4f26-8893-d30951c859d9" />
 <img width="1916" height="1093" alt="image" src="https://github.com/user-attachments/assets/5612fe0c-0744-4bc0-8b7b-e17e82159286" />
 
-## RESULT
-
-The program for creating Portfolio using HTML and CSS is executed successfully.
-
-
 
 ## RESULT
 The program for creating Portfolio using HTML and CSS is executed successfully.
